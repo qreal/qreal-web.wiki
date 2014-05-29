@@ -3,6 +3,7 @@
 Для дизайнер интерфейса нужно:
 
 1. Visual Studio 2013 (либо Visual Studio 2012 с typescript плагином http://www.typescriptlang.org/#Download) 
+2. Открыть и запустить проект
 
 Для построения мобильного приложения библиотекой PhoneGap:
 
