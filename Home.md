@@ -8,6 +8,7 @@
 
 * [Необходимые действия перед разработкой (Windows)](https://github.com/qreal/qreal-web/wiki/Необходимые-действия-перед-разработкой-\(Windows\))
 * [Необходимые действия перед разработкой (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Необходимые-действия-перед-разработкой-\(Ubuntu\))
+* [Примеры](https://github.com/qreal/qreal-web/wiki/Примеры)
 
 ## Процесс
 
