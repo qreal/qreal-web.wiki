@@ -5,8 +5,8 @@
 * установить npm (`sudo apt-get install npm`), nodejs (`sudo apt-get install nodejs`)
 * установить grunt-cli (`sudo npm install -g grunt-cli`)
 * перейти в директорию `SharedResources/src/main/webapp`
-* выполнить команду sudo npm install (при появлении ошибки `/usr/bin/env: node: No such file or directory`, сделать следующее: `sudo ln -s /usr/bin/nodejs /usr/bin/node`)
-* выполнить команду grunt для компиляции typescript в javascript 
+* выполнить команду `sudo npm install` (при появлении ошибки `/usr/bin/env: node: No such file or directory`, сделать следующее: `sudo ln -s /usr/bin/nodejs /usr/bin/node`)
+* выполнить команду `grunt` для компиляции typescript в javascript 
 * перейти в директорию `SharedResources/`
 * выполнить `mvn clean install`
 
