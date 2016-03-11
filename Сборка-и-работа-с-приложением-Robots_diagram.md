@@ -4,7 +4,7 @@
 * Выполнить команду `npm install` (в Ubuntu с `sudo`)
 * Выполнить команду `grunt`
 * Перейти в директорию `Robots_diagram/`
-* Выполнить `mvn clean tomcat7:run-war` (если все закончится успешно, можно перейти по ссылке localhost:8080/Robots_diagram/). *Для запуска tomcat на другом порте, например, на 8081, выполнить* `mvn clean -Dmaven.tomcat.port=8081 tomcat7:run-war`
+* Выполнить `mvn clean tomcat7:run-war` (если все закончится успешно, можно перейти по ссылке [localhost:8080/Robots_diagram/](http://localhost:8080/Robots_diagram/)). *Для запуска tomcat на другом порте, например, на 8081, выполнить* `mvn clean -Dmaven.tomcat.port=8081 tomcat7:run-war`
 
 ##### Работа после сборки:
 * Для обновления приложения при любом изменении необходимо пересобирать приложение (почему так подробнее описано в секции ["Общая архитектура проекта"](https://github.com/qreal/qreal-web/wiki/Общая-архитектура))
