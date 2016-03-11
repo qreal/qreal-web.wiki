@@ -10,6 +10,7 @@
 * [Необходимые действия перед разработкой (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Необходимые-действия-перед-разработкой-\(Ubuntu\))
 * [Общая архитектура проекта](https://github.com/qreal/qreal-web/wiki/Общая-архитектура)
 * [Примеры](https://github.com/qreal/qreal-web/wiki/Примеры)
+* [Сборка и работа с приложением Robots_diagram](https://github.com/qreal/qreal-web/wiki/Сборка-и-работа-с-приложением-Robots_diagram)
 
 ## Процесс
 
