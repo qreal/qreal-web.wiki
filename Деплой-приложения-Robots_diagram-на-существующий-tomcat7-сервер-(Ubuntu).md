@@ -3,6 +3,8 @@
 * Выполнить шаги из необходимых действий перед разработкой (https://github.com/qreal/qreal-web/wiki/Необходимые-действия-перед-разработкой-(Ubuntu))
 * Установить mysql-server, mysql-client
 * В mysql создать пользователя с именем user и паролем user и дать ему все права (на продакшн сервере рекоменудется сменить на что-то более безопасное здесь: https://github.com/qreal/qreal-web/blob/master/Robots_diagram/src/main/java/com/qreal/robots/config/production/ProdDataSourceConfig.java)
+* Перейти в директорию `Robots_diagram/`
+* В mysql выполнить команду `source setup.sql;`
 * Перейти в директорию настроек maven `/home/$username/.m2/`
 * Открыть файл `settings.xml` (создать, если нет)
 * Написать следующее ($username и $password заменить своими значениями):
