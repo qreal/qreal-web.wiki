@@ -11,6 +11,7 @@
 * [Общая архитектура проекта](https://github.com/qreal/qreal-web/wiki/Общая-архитектура)
 * [Примеры](https://github.com/qreal/qreal-web/wiki/Примеры)
 * [Сборка и работа с приложением Robots_diagram](https://github.com/qreal/qreal-web/wiki/Сборка-и-работа-с-приложением-Robots_diagram)
+* [Деплой приложения Robots_diagram на существующий tomcat7 сервер (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Деплой-приложения-Robots_diagram-на-существующий-tomcat7-сервер-\(Ubuntu\))
 
 ## Процесс
 
