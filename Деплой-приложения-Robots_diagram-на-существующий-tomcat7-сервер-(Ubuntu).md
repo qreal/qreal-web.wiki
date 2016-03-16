@@ -10,4 +10,4 @@
 * Выполнить команду `sudo npm install`
 * Выполнить команду `grunt`
 * Перейти в директорию `Robots_diagram/`
-* Выполнить команду `clean -Dspring.profiles.active=production tomcat7:redeploy`
+* Выполнить команду `mvn clean -Dspring.profiles.active=production tomcat7:redeploy`
