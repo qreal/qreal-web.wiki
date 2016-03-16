@@ -13,6 +13,7 @@
 * [Сборка и работа с приложением Robots_diagram](https://github.com/qreal/qreal-web/wiki/Сборка-и-работа-с-приложением-Robots_diagram)
 * [Деплой приложения Robots_diagram на существующий tomcat7 сервер (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Деплой-приложения-Robots_diagram-на-существующий-tomcat7-сервер-\(Ubuntu\))
 * [Сборка и работа с приложением StepicRobotsWeb-(Ubuntu)](https://github.com/qreal/qreal-web/wiki/Сборка-и-работа-с-приложением-StepicRobotsWeb-\(Ubuntu\))
+* [Деплой приложения StepicRobotsWeb на существующий tomcat7 сервер (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Деплой-приложения-StepicRobotsWeb-на-существующий-tomcat7-сервер-\(Ubuntu\))
 * [Формирование папки с задачами для StepicRobotsWeb](https://github.com/qreal/qreal-web/wiki/Формирование-папки-с-задачами-для-StepicRobotsWeb)
 
 ## Процесс
