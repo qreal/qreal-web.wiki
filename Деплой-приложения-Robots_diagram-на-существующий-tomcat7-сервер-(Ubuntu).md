@@ -6,6 +6,7 @@
 * Перейти в директорию `Robots_diagram/`
 * В mysql выполнить команду `source setup.sql;`
 * Настроить maven и tomcat для деплоя: https://github.com/qreal/qreal-web/wiki/Настройка-конфигурации-maven-и-tomcat-для-деплоя-через-maven-(Ubuntu)
+* Перезапустить tomcat7 командой `sudo service tomcat7 restart` 
 * Перейти в директорию `Robots_diagram/src/main/webapp`
 * Выполнить команду `sudo npm install`
 * Выполнить команду `grunt`
