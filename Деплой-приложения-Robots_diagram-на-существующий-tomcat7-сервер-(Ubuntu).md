@@ -7,6 +7,7 @@
 * В mysql выполнить команду `source setup.sql;`
 * Настроить maven и tomcat для деплоя: https://github.com/qreal/qreal-web/wiki/Настройка-конфигурации-maven-и-tomcat-для-деплоя-через-maven-(Ubuntu)
 * В файле `/etc/default/tomcat7` добавить в `JAVA_OPTS` 
+
 `-Dspring.profiles.active=production`
 * Перезапустить tomcat7 командой `sudo service tomcat7 restart` 
 * Перейти в директорию `Robots_diagram/src/main/webapp`
