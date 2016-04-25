@@ -15,6 +15,7 @@
 * [Сборка и работа с приложением StepicRobotsWeb-(Ubuntu)](https://github.com/qreal/qreal-web/wiki/Сборка-и-работа-с-приложением-StepicRobotsWeb-\(Ubuntu\))
 * [Деплой приложения StepicRobotsWeb на существующий tomcat7 сервер (Ubuntu)](https://github.com/qreal/qreal-web/wiki/Деплой-приложения-StepicRobotsWeb-на-существующий-tomcat7-сервер-\(Ubuntu\))
 * [Формирование папки с задачами для StepicRobotsWeb](https://github.com/qreal/qreal-web/wiki/Формирование-папки-с-задачами-для-StepicRobotsWeb)
+* [Изменение базового кода в SharedResources](https://github.com/qreal/qreal-web/wiki/Изменение-базового-кода-в-SharedResources)
 
 ## Процесс
 
