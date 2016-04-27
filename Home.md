@@ -21,3 +21,7 @@
 
 * [Стайлгайды](https://github.com/qreal/qreal-web/wiki/Style-guides)
 
+## Рефакторинг
+
+* [Микросервисная архитектура](https://github.com/qreal/qreal-web/wiki/Микросервисная-архитектура)
+
