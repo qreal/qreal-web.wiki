@@ -5,6 +5,7 @@
 * скачать и распаковать архив Apache Maven (http://maven.apache.org/download.cgi)
 * указать в системной переменной Path путь до директории bin распакованного архива
 * скачать и установить nodejs (https://nodejs.org/download/)
+* установить grunt-cli командой `npm install -g grunt-cli`
 * перейти в директорию `SharedResources/src/main/webapp`
 * выполнить команду `npm install`
 * выполнить команду `grunt` для компиляции typescript в javascript
